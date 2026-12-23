@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="om">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galmee Ijoollee - Kobbee Quufaa</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f7f6;
+      margin: 0;
+      padding: 20px;
+      color: #2c3e50;
+    }
+    .container {
+      max-width: 650px;
+      background: #ffffff;
+      margin: 0 auto;
+      padding: 28px;
+      border-radius: 10px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    }
+    h2 {
+      text-align: center;
+      color: #1f2937;
+      margin-top: 0;
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      text-align: center;
+      color: #6b7280;
+      margin-bottom: 24px;
+      font-size: 14px;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .full-width {
+      grid-column: 1 / -1;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 5px;
+      font-size: 14px;
+      color: #374151;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 14px;
+      background-color: #fff;
+    }
+    input:focus, select:focus {
+      border-color: #27ae60;
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(39, 174, 96, 0.12);
+    }
+    button {
+      width: 100%;
+      padding: 13px;
+      margin-top: 20px;
+      background-color: #27ae60;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover { background-color: #219150; }
+    button:disabled {
+      background-color: #9ca3af;
+      cursor: not-allowed;
+    }
+    #ergaa {
+      margin-top: 16px;
+      padding: 12px;
+      border-radius: 6px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 14px;
+      display: none;
+    }
+    .success {
+      display: block !important;
+      background-color: #dcfce7;
+      color: #166534;
+      border: 1px solid #86efac;
+    }
+    .error {
+      display: block !important;
+      background-color: #fee2e2;
+      color: #991b1b;
+      border: 1px solid #fca5a5;
+    }
+    .loading {
+      display: block !important;
+      background-color: #e0f2fe;
+      color: #075985;
+      border: 1px solid #7dd3fc;
+    }
+    @media (max-width: 600px) {
+      .form-grid { grid-template-columns: 1fr; }
+      .container { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Faarmaatii Galmee Ijoollee Kobbee Quufaa</h2>
+    <p class="subtitle">Odeeffannoo keessan sirriitti guutaa ergaa</p>
+
+    <form id="galmee-form">
+      <div class="form-grid">
+        <div>
+          <label for="maqaa_jalqaba">Maqaa Jalqabaa</label>
+          <input type="text" id="maqaa_jalqaba" name="maqaa_jalqaba" placeholder="Fkn: Caalaa" required>
+        </div>
+
+        <div>
+          <label for="maqaa_gidduu">Maqaa Gidduu (Abbaa)</label>
+          <input type="text" id="maqaa_gidduu" name="maqaa_gidduu" placeholder="Fkn: Tolosa" required>
+        </div>
+
+        <div>
+          <label for="maqaa_dhuma">Maqaa Dhumaa (Akaakayyuu)</label>
+          <input type="text" id="maqaa_dhuma" name="maqaa_dhuma" placeholder="Fkn: Gammadaa" required>
+        </div>
+
+        <div>
+          <label for="sadarkaa_barnoota">Sadarkaa Barnootaa</label>
+          <select id="sadarkaa_barnoota" name="sadarkaa_barnoota" required>
+            <option value="">-- Filadhu --</option>
+            <option value="Sadarkaa 1ffaa">Sadarkaa 1ffaa (1-8)</option>
+            <option value="Sadarkaa 2ffaa">Sadarkaa 2ffaa (9-12)</option>
+            <option value="Dippiloomaa">Dippiloomaa / TVET</option>
+            <option value="Digirii 1ffaa">Digirii 1ffaa (BA/BSc)</option>
+            <option value="Maastarsii">Digirii 2ffaa (MA/MSc)</option>
+            <option value="Kan biroo">Kan biroo</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="gosa_barnoota">Gosa Barnootaa</label>
+          <input type="text" id="gosa_barnoota" name="gosa_barnoota" placeholder="Fkn: Computer Science" required>
+        </div>
+
+        <div>
+          <label for="dhaabbata">Dhaabbata Irraa Eebbifamte</label>
+          <input type="text" id="dhaabbata" name="dhaabbata" placeholder="Fkn: Yuunivarsiitii Bulee Hooraa" required>
+        </div>
+
+        <div>
+          <label for="guyyaa_dhaloota">Guyyaa Dhalootaa</label>
+          <input type="date" id="guyyaa_dhaloota" name="guyyaa_dhaloota" required>
+        </div>
+
+        <div>
+          <label for="bilbila">Lakkoofsa Bilbilaa</label>
+          <input type="tel" id="bilbila" name="bilbila" placeholder="Fkn: 0912345678" required>
+        </div>
+
+        <div class="full-width">
+          <label for="national_id">National ID (Waraqaa Eenyummaa Biyyaalessaa)</label>
+          <input type="text" id="national_id" name="national_id" placeholder="Fkn: FAN-1234-5678-9012" required>
+        </div>
+
+        <div class="full-width">
+          <label for="email">Emailii Sirrii</label>
+          <input type="email" id="email" name="email" placeholder="Fkn: maqaa@gmail.com" required>
+        </div>
+      </div>
+
+      <button type="submit" id="submit-btn">Olkaa'i (Save)</button>
+    </form>
+
+    <div id="ergaa"></div>
+  </div>
+
+  <script>
+    // ASIRRATTI Web app URL Google Apps Script kee galchi
+    const SCRIPT_URL = 'https://script.google.com/macros/s/LINKII_KEE_AS_KAAI/exec';
+
+    const form = document.getElementById('galmee-form');
+    const submitBtn = document.getElementById('submit-btn');
+    const ergaaEl = document.getElementById('ergaa');
+
+    const FIELDS = [
+      'maqaa_jalqaba',
+      'maqaa_gidduu',
+      'maqaa_dhuma',
+      'sadarkaa_barnoota',
+      'gosa_barnoota',
+      'dhaabbata',
+      'guyyaa_dhaloota',
+      'bilbila',
+      'national_id',
+      'email'
+    ];
+
+    function ergaaMuldhisi(text, type) {
+      ergaaEl.textContent = text;
+      ergaaEl.className = type;
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      if (SCRIPT_URL.includes('LINKII_KEE_AS_KAAI')) {
+        ergaaMuldhisi('Dursa SCRIPT_URL bakka linkii Google Apps Script kee sirrii galchi.', 'error');
+        return;
+      }
+
+      const payload = {};
+      FIELDS.forEach(f => {
+        payload[f] = document.getElementById(f).value.trim();
+      });
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Ergamaa jira...';
+      ergaaMuldhisi('Odeeffannoon keessan ergamaa jira, obsaan eegaa...', 'loading');
+
+      try {
+        await fetch(SCRIPT_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        });
+
+        ergaaMuldhisi(
+          `Galatoomi ${payload.maqaa_jalqaba}! Odeeffannoon keessan milkaa'inaan galmaa'eera.`,
+          'success'
+        );
+        form.reset();
+      } catch (err) {
+        ergaaMuldhisi('Dogoggorri erguu uumameera. Interneetii keessan mirkaneessaatii irra deebi\'aa yaalaa.', 'error');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Olkaa'i (Save)";
+      }
+    });
+  </script>
+
+</body>
+</html>
